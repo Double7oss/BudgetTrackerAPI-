@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# Python
+.venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Test cache
+.pytest_cache/
+
+# IDE / Claude
+.claude/
+
+# Docker volumes (if any local artifacts)
+postgres_data/
